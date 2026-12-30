@@ -1,0 +1,11 @@
+@simple_AI_agent_HostAddress = http://localhost:5062
+
+GET {{simple_AI_agent_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{simple_AI_agent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
